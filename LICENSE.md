@@ -1,4 +1,4 @@
-# 
+# Premium Soda PDF plugins for Mac OS | Advanced Soda PDF plugins for PC Windows. Featuring corporate cards and annotation tools — optimized for maximum performance on every platform.
 
 
 
